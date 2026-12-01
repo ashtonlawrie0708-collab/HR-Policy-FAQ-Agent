@@ -1,0 +1,67 @@
+{
+  "organisation": "Infrastructure and Engineering Consultancy (fictional demonstration)",
+  "status": "Academic sample only; not approved company policy",
+  "version": "demo-1",
+  "policies": [
+    {
+      "id": "HR-01",
+      "category": "Casual leave",
+      "policy": "12 days annually. Carry-forward not specified."
+    },
+    {
+      "id": "HR-02",
+      "category": "Sick leave",
+      "policy": "10 days annually."
+    },
+    {
+      "id": "HR-03",
+      "category": "Earned leave",
+      "policy": "15 days annually."
+    },
+    {
+      "id": "HR-04",
+      "category": "Leave application",
+      "policy": "Reporting manager approval required."
+    },
+    {
+      "id": "HR-05",
+      "category": "Local travel",
+      "policy": "INR 8 per km for approved personal car travel."
+    },
+    {
+      "id": "HR-06",
+      "category": "Accommodation",
+      "policy": "INR 2500 per night for approved tours."
+    },
+    {
+      "id": "HR-07",
+      "category": "Food allowance",
+      "policy": "INR 750 per day during approved tours."
+    },
+    {
+      "id": "HR-08",
+      "category": "Reimbursement",
+      "policy": "Submit within 15 days."
+    },
+    {
+      "id": "HR-09",
+      "category": "Onboarding",
+      "policy": "Identity proof, PAN, educational certificates and bank details through secure HR channels."
+    },
+    {
+      "id": "HR-10",
+      "category": "Site joining",
+      "policy": "Safety induction, PPE and project reporting required."
+    },
+    {
+      "id": "HR-11",
+      "category": "Exceptions",
+      "policy": "HR Head approval required."
+    },
+    {
+      "id": "HR-12",
+      "category": "Confidential complaints",
+      "policy": "Refer to confidential HR reporting channel."
+    }
+  ]
+}
