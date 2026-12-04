@@ -1,0 +1,16 @@
+Tool name: hr_policy_lookup
+
+Tool description:
+Retrieve the HR policy database for an Infrastructure and Civil Engineering Consultancy organisation.
+
+Call this tool whenever an employee asks about leave entitlements, travel reimbursement, accommodation limits, food allowances, onboarding documents, site joining procedures or specific HR policy requirements.
+
+The tool returns a JSON database containing policy reference numbers, categories and policy provisions.
+
+Use the returned policy information to answer employee questions accurately and identify the applicable policy reference number.
+
+Do not call this tool for greetings, general introductions or sensitive complaints requiring direct HR Head referral.
+
+If the requested policy is missing, ambiguous or unavailable, recommend escalation to the HR Head. Never invent policy information.
+
+The current database contains fictional sample policies for academic demonstration only.
